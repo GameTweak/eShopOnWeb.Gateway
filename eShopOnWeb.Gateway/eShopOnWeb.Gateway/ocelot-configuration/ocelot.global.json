@@ -1,0 +1,6 @@
+{
+  "GlobalConfiguration": {
+    "BaseUrl": "https://localhost:7247" // "http://localhost:5136"
+  }
+}
+
